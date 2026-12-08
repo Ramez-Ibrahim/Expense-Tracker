@@ -61,7 +61,7 @@ for (const expense of expenses) {
     totalAmount += expense.amount;
     totalAmountCell.textContent = totalAmount;
 
-    const newRow = expensesTableBody.inserRow();
+    const newRow = expensesTableBody.insertRow();
     const categoryCell = newRow.insertCell();
     const amountCell = newRow.insertCell();
     const dateCell = newRow.insertCell();
